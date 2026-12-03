@@ -1,0 +1,9 @@
+﻿namespace S100ExchangeSetGenerator.Interface
+{
+    public interface IS100_SE_SignatureOnData : IXmlAssist
+    {
+        string Certificate { get; set; }
+        string CertificateRef { get; set; }
+        string Id { get; set; }
+    }
+}

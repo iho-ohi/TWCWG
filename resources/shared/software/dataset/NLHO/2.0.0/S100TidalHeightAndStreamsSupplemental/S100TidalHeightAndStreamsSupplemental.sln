@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "S100TidalHeightAndStreamsSupplemental", "S100TidalHeightAndStreamsSupplemental\S100TidalHeightAndStreamsSupplemental.csproj", "{BF16A803-4A4B-4A06-B8D5-F9BF6E3FF77B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF16A803-4A4B-4A06-B8D5-F9BF6E3FF77B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF16A803-4A4B-4A06-B8D5-F9BF6E3FF77B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF16A803-4A4B-4A06-B8D5-F9BF6E3FF77B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF16A803-4A4B-4A06-B8D5-F9BF6E3FF77B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9BF2AD7B-FC92-47AB-9850-CC4EB71A5371}
+	EndGlobalSection
+EndGlobal

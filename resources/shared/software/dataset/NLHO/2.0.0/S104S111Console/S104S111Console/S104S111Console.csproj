@@ -1,0 +1,1808 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Samples\HP33\2026\Amaliahaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Amelander-Westgat-platform_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Baalhoek_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Bath_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Bergse Diepsluis west_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Breskens-Veerhaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Brouwershavensche Gat 08_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Brouwershavensche Gat punt 02_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Cadzand_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Delfzijl_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Den Helder_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Den-Oever-buiten_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Dordrecht_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Eemhaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Eemshaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Euro platform_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\F3-platform_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Gat van Borssele_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Geulhaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Goidschalxoord_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Hansweert_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Haringvliet 10_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Harlingen_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Harmsenbrug_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Hartelbrug_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Hartelhaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Hoek van Holland_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Holwerd_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Huibertgat_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\IJmuiden-buitenhaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\K13a-platform_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\K14-platform_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Kats-buiten_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Kornwerderzand-buiten_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Krammersluizen-west_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Krimpen-ad-Lek_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\L9-platform_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Lauwersoog_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Lichteiland Goeree_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Maassluis_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Marollegat_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Moerdijk_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Nes_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Nieuwe Statenzijl_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Oosterschelde 11_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Oosterschelde 14_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Oudeschild_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Overloop van Hansweert_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Parksluis_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Platform-A12_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Platform-F16-A_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Platform-J6_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Rak noord_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Roompot binnen_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Roompot buiten_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Rotterdam_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Rozenburgsesluis zuidzijde_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Schaar van de Noord_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Scheveningen_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Schiermonnikoog_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Schoonhoven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Spijkenisse_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Stavenisse_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Stellendam-buiten_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Suurhofbrug-noordzijde_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Tennesseehaven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Terneuzen_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Terschelling Noordzee_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Texel Noordzee_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Vlaardingen_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Vlakte van de Raan_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Vlieland haven_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Vlissingen_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Walsoorden_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\West-Terschelling_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Westkapelle_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Wierumergronden_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Yerseke_2026_INT.xml" />
+    <None Remove="Samples\HP33\2026\Zeebrugge_2026_INT.xml" />
+    <None Remove="Samples\HP33\tidalstations_positions.xml" />
+    <None Remove="Samples\S104_maps2d_fews_rmm_osr_202407240000_spring_ALAT.nc" />
+    <None Remove="Samples\S111_maps2d_fews_rmm_osr_202407240000_spring_S5_S10_S15.nc" />
+    <None Remove="Samples\tidalstreams_1032.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Samples\HP33\2026\Amaliahaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Amelander-Westgat-platform_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Baalhoek_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Bath_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Bergse Diepsluis west_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Breskens-Veerhaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Brouwershavensche Gat 08_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Brouwershavensche Gat punt 02_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Cadzand_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Delfzijl_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Den Helder_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Den-Oever-buiten_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Dordrecht_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Eemhaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Eemshaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Euro platform_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\F3-platform_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Gat van Borssele_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Geulhaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Goidschalxoord_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Hansweert_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Haringvliet 10_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Harlingen_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Harmsenbrug_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Hartelbrug_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Hartelhaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Hoek van Holland_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Holwerd_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Huibertgat_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\IJmuiden-buitenhaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\K13a-platform_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\K14-platform_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Kats-buiten_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Kornwerderzand-buiten_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Krammersluizen-west_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Krimpen-ad-Lek_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\L9-platform_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Lauwersoog_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Lichteiland Goeree_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Maassluis_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Marollegat_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Moerdijk_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Nes_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Nieuwe Statenzijl_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Oosterschelde 11_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Oosterschelde 14_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Oudeschild_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Overloop van Hansweert_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Parksluis_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Platform-A12_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Platform-F16-A_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Platform-J6_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Rak noord_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Roompot binnen_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Roompot buiten_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Rotterdam_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Rozenburgsesluis zuidzijde_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Schaar van de Noord_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Scheveningen_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Schiermonnikoog_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Schoonhoven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Spijkenisse_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Stavenisse_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Stellendam-buiten_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Suurhofbrug-noordzijde_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Tennesseehaven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Terneuzen_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Terschelling Noordzee_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Texel Noordzee_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Vlaardingen_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Vlakte van de Raan_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Vlieland haven_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Vlissingen_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Walsoorden_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\West-Terschelling_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Westkapelle_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Wierumergronden_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Yerseke_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\2026\Zeebrugge_2026_INT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\HP33\tidalstations_positions.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\S104_maps2d_fews_rmm_osr_202407240000_spring_ALAT.nc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\S111_maps2d_fews_rmm_osr_202407240000_spring_S5_S10_S15.nc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Samples\tidalstreams_1032.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NLHO.S100TidalHeightsAndStreamsGenerator" Version="1.2.240" />
+    <PackageReference Include="NLHO.S100TidalHeightsAndStreamsGenerator.Supplemental" Version="1.0.32" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.10\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.11\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.12\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.14\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn-0_10-S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn-0_15-S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn-0_5-S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.15\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\streamgrid_linear_direct_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\streamgrid_linear_vector_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-101FC_2.0.0.20241016.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-102FC_2.0.0.20241205.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-122FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-122FC_1.2.1.20240916.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-122FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-123FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-123FC_1.2.1.20250807.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-123FC_2.0.0.20260406.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-131FC_1.0.0.20230315.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Support\S-131FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.30\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\streamgrid_linear_direct_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\streamgrid_linear_vector_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-101FC_2.0.0.20241016.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-102FC_2.0.0.20241205.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-122FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-122FC_1.2.1.20240916.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-122FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-123FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-123FC_1.2.1.20250807.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-123FC_2.0.0.20260406.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-131FC_1.0.0.20230315.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Support\S-131FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.31\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\BCP_gridvelocitytable_sigmaLayer_Zeebrugge-0101-0102-CSV_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\maps2d_fews_rmm_osr_202407240000_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\S111_maps2d_fews_rmm_osr_202407240000_spring_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\streamgrid_linear_direct_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\streamgrid_linear_vector_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\StroomatlasZeebrugge2024_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-101FC_2.0.0.20241016.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-102FC_2.0.0.20241205.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-122FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-122FC_1.2.1.20240916.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-122FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-123FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-123FC_1.2.1.20250807.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-123FC_2.0.0.20260406.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-131FC_1.0.0.20230315.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Support\S-131FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.32\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.8\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\hydr0035\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.9\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\Matroos_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.0\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.13\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="C:\Users\richa\.nuget\packages\nlho.s100tidalheightsandstreamsgenerator.supplemental\1.0.7\contentFiles\any\net7.0\Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Variables>
+    <Variable name="xData" dimensions="2" dataType="double">x</Variable>
+    <Variable name="yData" dimensions="2" dataType="double">y</Variable>
+    <Variable name="timeData" dimensions="1" dataType="double">time</Variable>
+    <Variable name="velvData" dimensions="3" dataType="Single">VELV</Variable>
+    <Variable name="veluData" dimensions="3" dataType="Single">VELU</Variable>
+	<Variable name="veluAbsData" dimensions="3" dataType="Single">VELUV_ABS</Variable>
+	<Variable name="sepData" dimensions="3" dataType="Single">SEP</Variable>
+</Variables>

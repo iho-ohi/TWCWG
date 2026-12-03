@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <FileVersion>1.0.231</FileVersion>
+    <AssemblyVersion>1.0.231</AssemblyVersion>
+    <Version>1.0.231</Version>
+    <PackAsTool>True</PackAsTool>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EncDotNet.Iso8211" Version="0.7.0" />
+    <PackageReference Include="EncDotNet.S100.Datasets.S101" Version="0.23.0" />
+    <PackageReference Include="NetTopologySuite" Version="2.6.0" />
+    <PackageReference Include="PureHDF" Version="2.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Nuget\content\" />
+    <Folder Include="Nuget\lib\net8.0\" />
+    <Folder Include="Nuget\tools\" />
+    <Folder Include="Validators\" />
+  </ItemGroup>
+
+</Project>

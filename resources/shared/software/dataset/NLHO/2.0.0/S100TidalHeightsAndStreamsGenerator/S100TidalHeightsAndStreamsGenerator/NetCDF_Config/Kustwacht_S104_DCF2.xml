@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Variables>
+    <Variable name="xData" dimensions="1" dataType="double">lon</Variable>
+    <Variable name="yData" dimensions="1" dataType="double">lat</Variable>
+    <Variable name="timeData" dimensions="1" dataType="double">time</Variable>
+    <Variable name="sepData" dimensions="3" dataType="float">se</Variable>
+</Variables>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Variables>
+    <Variable name="northData" dimensions="3" dataType="Single">NORTH_VEL</Variable>
+    <Variable name="eastData" dimensions="3" dataType="Single">EAST_VEL</Variable>
+    <Variable name="longitudeData" dimensions="2" dataType="Single">LONGITUDE</Variable>
+    <Variable name="latitudeData" dimensions="2" dataType="Single">LATITUDE</Variable>
+    <Variable name="timeData" dimensions="2" dataType="Int64">TIME</Variable>
+    <Variable name="dayData" dimensions="2" dataType="Int64">DAY</Variable>
+</Variables>
