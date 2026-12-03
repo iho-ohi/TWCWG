@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Variables>
+  <Variable name="xData" dimensions="2" dataType="double">lon</Variable>
+  <Variable name="yData" dimensions="2" dataType="double">lat</Variable>
+  <Variable name="timeData" dimensions="1" dataType="double">time</Variable>
+  <Variable name="velvData" dimensions="3" dataType="single">northward_water_velocity_0_15m</Variable>
+  <Variable name="veluData" dimensions="3" dataType="single">eastward_water_velocity_0_15m</Variable>
+  <TypeOfData>CDF</TypeOfData>
+  <CoordinateSystem>WGS84</CoordinateSystem>
+</Variables>

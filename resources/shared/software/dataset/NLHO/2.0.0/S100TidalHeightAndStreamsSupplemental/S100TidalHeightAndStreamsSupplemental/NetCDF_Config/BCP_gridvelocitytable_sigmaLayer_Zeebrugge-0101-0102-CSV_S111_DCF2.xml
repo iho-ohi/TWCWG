@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Variables>
+  <Variable name="x" dimensions="0" dataType="double">2</Variable>
+  <Variable name="y" dimensions="0" dataType="double">3</Variable>
+  <Variable name="time" dimensions="0" dataType="double">0</Variable>
+  <Variable name="mag" dimensions="0" dataType="single">9</Variable>
+  <Variable name="dir" dimensions="0" dataType="single">10</Variable>
+  <Variable name="point" dimensions="0" dataType="int16">1</Variable>
+  <TypeOfData>CSV</TypeOfData>
+  <CoordinateSystem>ETRS89 / UTM zone 31N</CoordinateSystem>
+  <TimeStamps>Relative</TimeStamps>
+  <ReferenceTidalStation>Zeebrugge_2026_INT.xml</ReferenceTidalStation>
+  <StartTime>2026-01-01</StartTime>
+  <EndTime>2026-02-01</EndTime>
+  <FlowSpeedUnit>Knots</FlowSpeedUnit>
+</Variables>

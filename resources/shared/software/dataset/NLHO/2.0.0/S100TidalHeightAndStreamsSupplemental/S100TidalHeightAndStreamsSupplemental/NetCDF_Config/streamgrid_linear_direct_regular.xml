@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Variables>
+    <Variable name="x" dimensions="0" dataType="double">lon</Variable>
+    <Variable name="y" dimensions="0" dataType="double">lat</Variable>
+    <Variable name="time" dimensions="0" dataType="double">time</Variable>
+    <Variable name="mag" dimensions="0" dataType="Single">vn</Variable>
+    <Variable name="dir" dimensions="0" dataType="Single">un</Variable>
+	<Variable name="point" dimensions="0" dataType="int16">point</Variable>
+</Variables>

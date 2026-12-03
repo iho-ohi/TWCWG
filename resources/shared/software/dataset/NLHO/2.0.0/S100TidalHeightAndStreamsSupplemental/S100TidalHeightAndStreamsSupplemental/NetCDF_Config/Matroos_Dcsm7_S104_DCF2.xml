@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Variables>
+    <Variable name="xData" dimensions="1" dataType="double">Mesh_face_x</Variable>
+    <Variable name="yData" dimensions="1" dataType="double">Mesh_face_y</Variable>
+    <Variable name="timeData" dimensions="1" dataType="double">time</Variable>
+    <Variable name="sepData" dimensions="2" dataType="float">sep</Variable>
+</Variables>

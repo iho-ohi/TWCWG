@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Variables>
+	<Variable name="veluData" dimensions="3" dataType="Single">eastward_water_velocity_surface</Variable>
+	<Variable name="velvData" dimensions="3" dataType="Single">northward_water_velocity_surface</Variable>
+	<Variable name="xData" dimensions="2" dataType="double">lon</Variable>
+	<Variable name="yData" dimensions="2" dataType="double">lat</Variable>
+	<Variable name="timeData" dimensions="1" dataType="double">time</Variable>
+</Variables>
