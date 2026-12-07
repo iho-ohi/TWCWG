@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <!-- 
-  Version 2.0.0 Build 20240801 Update of the S-111 Edition 1.0.0 PC for S-111 Edition 2.0.0
+  Version 2.0.1 Build 20240801 Update of the S-111 Edition 1.0.0 PC for S-111 Edition 2.0.1
     Updated by Raphael Malyankar (Portolan Sciences LLC)
 -->
 <pc:portrayalCatalog xmlns:pc="http://www.iho.int/S100PortrayalCatalog/5.2"
   xmlns:xsl="http://www.w3.org/2001/XMLSchema"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   productId="S-111"
-  version="2.0.0"
+  version="2.0.1"
   xsi:schemaLocation="http://www.iho.int/S100PortrayalCatalog/5.2 https://schemas.s100dev.net/schemas/S100/5.2.0/S100PC/20240415/S100PortrayalCatalog.xsd">
   <pixmaps/>
   <colorProfiles>

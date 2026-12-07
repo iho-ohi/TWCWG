@@ -4,7 +4,6 @@ function SurfaceCurrent(feature, featurePortrayal, contextParameters)
 
     featurePortrayal:AddInstructions ("SymbolAnnotation:SCAROW01,surfaceCurrentDirection,,GeographicCRS,0.0,1.0,0.2")
     featurePortrayal:AddInstructions ("LookupEntry:SurfaceCurrentSpeedBand1,0.0,0.5,geLtInterval")
-    featurePortrayal:AddInstructions ("CoverageFill:surfaceCurrentSpeed")
 
     featurePortrayal:AddInstructions ("SymbolAnnotation:SCAROW02,surfaceCurrentDirection,,GeographicCRS,0.0,1.0,0.2")
     featurePortrayal:AddInstructions ("LookupEntry:SurfaceCurrentSpeedBand2,0.5,1.0,geLtInterval")
@@ -31,4 +30,6 @@ function SurfaceCurrent(feature, featurePortrayal, contextParameters)
 
     featurePortrayal:AddInstructions ("SymbolAnnotation:SCAROW09,surfaceCurrentDirection,,GeographicCRS,0.0,1.0,2.6")
     featurePortrayal:AddInstructions ("LookupEntry:SurfaceCurrentSpeedBand9,13.0,,geSemiInterval")
+
+    featurePortrayal:AddInstructions ("CoverageFill:surfaceCurrentSpeed")
 end
