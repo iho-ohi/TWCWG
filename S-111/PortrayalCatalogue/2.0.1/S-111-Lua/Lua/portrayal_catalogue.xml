@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <!-- 
-  Version 2.0.1 Build 20240801 Update of the S-111 Edition 1.0.0 PC for S-111 Edition 2.0.1
+  Version 2.0.0 Build 20240801 Update of the S-111 Edition 1.0.0 PC for S-111 Edition 2.0.0
     Updated by Raphael Malyankar (Portolan Sciences LLC)
+  Version 2.0.1 Build 20261208 Update (NIWC) for S-111 Edition 2.0.1
 -->
 <pc:portrayalCatalog xmlns:pc="http://www.iho.int/S100PortrayalCatalog/5.2"
   xmlns:xsl="http://www.w3.org/2001/XMLSchema"
