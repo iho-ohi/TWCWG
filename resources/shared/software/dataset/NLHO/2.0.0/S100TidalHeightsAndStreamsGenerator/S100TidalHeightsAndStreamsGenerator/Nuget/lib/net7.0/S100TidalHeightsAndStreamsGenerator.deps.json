@@ -1,0 +1,109 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "S100TidalHeightsAndStreamsGenerator/1.2.240": {
+        "dependencies": {
+          "NetTopologySuite": "2.6.0",
+          "ProjNET": "2.0.0",
+          "PureHDF": "2.1.2",
+          "SDSLite": "3.0.1"
+        },
+        "runtime": {
+          "S100TidalHeightsAndStreamsGenerator.dll": {}
+        }
+      },
+      "NetTopologySuite/2.6.0": {
+        "runtime": {
+          "lib/netstandard2.1/NetTopologySuite.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "ProjNET/2.0.0": {
+        "dependencies": {
+          "System.Memory": "4.5.3",
+          "System.Numerics.Vectors": "4.5.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/ProjNET.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "PureHDF/2.1.2": {
+        "runtime": {
+          "lib/net6.0/PureHDF.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.1.2.0"
+          }
+        }
+      },
+      "SDSLite/3.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/ScientificDataSet.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "System.Memory/4.5.3": {},
+      "System.Numerics.Vectors/4.5.0": {}
+    }
+  },
+  "libraries": {
+    "S100TidalHeightsAndStreamsGenerator/1.2.240": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NetTopologySuite/2.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1B1OTacTd4QtFyBeuIOcThwSSLUdRZU3bSFIwM8vk36XiZlBMi3K36u74e4OqwwHRHUuJC1PhbDx4hyI266X1Q==",
+      "path": "nettopologysuite/2.6.0",
+      "hashPath": "nettopologysuite.2.6.0.nupkg.sha512"
+    },
+    "ProjNET/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iMJG8qpGJ8SjFrB044O8wgo0raAWCdG1Bvly0mmVcjzsrexDHhC+dUct6Wb1YwQtupMBjSTWq7Fn00YeNErprA==",
+      "path": "projnet/2.0.0",
+      "hashPath": "projnet.2.0.0.nupkg.sha512"
+    },
+    "PureHDF/2.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VeJM2EhQPU/HfoZxic2HDjF+CJEskJVuvU7vB4y29F6eJ6gnuLjudlSpFhUX+FY+jB6THpgWPByej5ay0X4g+Q==",
+      "path": "purehdf/2.1.2",
+      "hashPath": "purehdf.2.1.2.nupkg.sha512"
+    },
+    "SDSLite/3.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-k4cfBsRvj7sAGDDV3F6hAV89k1lhZsK6h5UcUsQ0sW8m5e8ElyQwMtvO9Di4eDVDf/hwlulW4KWF5ozGrH7+iA==",
+      "path": "sdslite/3.0.1",
+      "hashPath": "sdslite.3.0.1.nupkg.sha512"
+    },
+    "System.Memory/4.5.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3oDzvc/zzetpTKWMShs1AADwZjQ/36HnsufHRPcOjyRAAMLDlu2iD33MBI2opxnezcVUtXyqDXXjoFMOU9c7SA==",
+      "path": "system.memory/4.5.3",
+      "hashPath": "system.memory.4.5.3.nupkg.sha512"
+    },
+    "System.Numerics.Vectors/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QQTlPTl06J/iiDbJCiepZ4H//BVraReU4O4EoRw1U02H5TLUIT7xn3GnDp9AXPSlJUDyFs4uWjWafNX6WrAojQ==",
+      "path": "system.numerics.vectors/4.5.0",
+      "hashPath": "system.numerics.vectors.4.5.0.nupkg.sha512"
+    }
+  }
+}
