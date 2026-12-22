@@ -1,0 +1,986 @@
+<!DOCTYPE HTML>
+<html>
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>Codelists S104/2.0.1/20261221/resources/Codelists/cat/codelists.xml</title>
+      <style>
+        table, td, th {
+        border: black solid 1px;
+        empty-cells: show;
+        }
+        table {
+        width: 96%;
+        border-collapse: collapse;
+        }
+        td, th {
+        vertical-align: top;
+        padding-left: 4px;
+        padding-right: 3px;
+        }
+        thead {
+        background-color: #f0f0f0;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        }
+      </style>
+   </head>
+   <body><a id="top"></a><h1>Codelist Catalog</h1>
+      <p>This report describes an ISO TC211 or S-100 codelist catalog, the codelist(s) in the
+         catalog, and the values and definitions of the codes.</p>
+      <p> Original stylesheet by Ted Habermann for ISO TC211 codelists.</p>
+      <p> Stylesheet adapted by Raphael Malyankar for the S-100 codelists.</p>
+      <h2>Catalog</h2><b>Name: </b>S-104 Codelists<br><b>Scope: </b>Codelists for description of product-specific enumerations for S-104. Does not include
+      enumerations or codelists for exchange catalogues (S-100 Part 17); those enumerations
+      or codelists are defined as XML Schema enumerations or in ISO or generic S-100 resources
+      files.<br><b>Field of application: </b>Enumerations used in S-104 2.0.1<br><b>Version: </b>2.0.1<br><b>Date: </b>2026-12-21<br><b>Number of CodeLists: </b>11<br><b>Total Number of items: </b>80
+      <hr><a href="S104_DataDynamicity"></a><h2>Codelist Name: 
+         DataDynamicity
+         </h2><b>Identifier:</b>
+      S104_DataDynamicity
+       (urn:mrn:iho:pub:spec:S104:2:0)<br><b>Definition: </b>
+      Classification of data according to the relationship between the time of its collection,
+      generation, or calculation of generation parameters, in relation to the time of publication
+      of the dataset.
+      <br><b>CodeSpace: </b>urn:mrn:iho:pub:spec:S104:2:0<br><b>Description: </b>
+      Enumeration S104_DataDynamicity.
+      <br><b>Number of items: </b>4
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>
+                  1
+                  </td>
+               <td>numeric</td>
+               <td>
+                  observation
+                  </td>
+               <td>urn:mrn:iho:pub:spec:S104:2:0</td>
+               <td>
+                  Values from in-situ sensor(s); may be quality controlled and stored after collection
+                  </td>
+               <td>Includes both historical and real-time observations.</td>
+            </tr>
+            <tr>
+               <td>
+                  2
+                  </td>
+               <td>numeric</td>
+               <td>
+                  astronomicalPrediction
+                  </td>
+               <td>urn:mrn:iho:pub:spec:S104:2:0</td>
+               <td>
+                  Values computed using harmonic analysis or other proven method of tidal analysis
+                  </td>
+               <td>IHO Res. 3/1919, as amended</td>
+            </tr>
+            <tr>
+               <td>
+                  3
+                  </td>
+               <td>numeric</td>
+               <td>
+                  analysisOrHybrid
+                  </td>
+               <td>urn:mrn:iho:pub:spec:S104:2:0</td>
+               <td>
+                  Values calculated by statistical or other indirect methods, or a combination of methods
+                  </td>
+               <td>A hybrid method combines two or more approaches</td>
+            </tr>
+            <tr>
+               <td>
+                  5
+                  </td>
+               <td>numeric</td>
+               <td>
+                  hydrodynamicForecast
+                  </td>
+               <td>urn:mrn:iho:pub:spec:S104:2:0</td>
+               <td>
+                  Values calculated from a two- or three-dimensional dynamic simulation of future conditions
+                  using predicted data for boundary forcing, via statistical method or combination
+                  </td>
+               <td>A forecast is a simulation made for many hours into the future using predicted winds,
+                  water levels, etc.</td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="waterLevelTrend"></a><h2>Codelist Name: waterLevelTrend</h2><b>Identifier:</b>waterLevelTrend (urn:mrn:iho:pub:spec:S104:2:0)<br><b>Definition: </b>The tendency of water level to change in a particular direction<br><b>CodeSpace: </b>urn:mrn:iho:pub:spec:S104:2:0<br><b>Description: </b>
+      Enumeration attribute waterLevelTrend
+      <br><b>Number of items: </b>3
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>
+                  1
+                  </td>
+               <td>numeric</td>
+               <td>
+                  decreasing
+                  </td>
+               <td>urn:mrn:iho:pub:spec:S104:2:0</td>
+               <td>
+                  Becoming smaller in magnitude.
+                  </td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>
+                  2
+                  </td>
+               <td>numeric</td>
+               <td>
+                  increasing
+                  </td>
+               <td>urn:mrn:iho:pub:spec:S104:2:0</td>
+               <td>
+                  Becoming larger in magnitude.
+                  </td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>
+                  3
+                  </td>
+               <td>numeric</td>
+               <td>
+                  steady
+                  </td>
+               <td>urn:mrn:iho:pub:spec:S104:2:0</td>
+               <td>
+                  Constant.
+                  </td>
+               <td></td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="typeOfHorizontalCRS"></a><h2>Codelist Name: typeOfHorizontalCRS</h2><b>Identifier:</b>S100_HDF_typeOfHorizontalCRS (urn:mrn:iho:pub:S100:5:0)<br><b>Definition: </b>Codes for describing the type of the two-dimensional horizontal CRS<br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:0<br><b>Description: </b>
+      S-100 Part 10c enumeration typeOfHorizontalCRS
+      <br><b>Number of items: </b>2
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>1</td>
+               <td>numeric</td>
+               <td>geodeticCRS2D</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Two-dimensional geodetic CRS</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>2</td>
+               <td>numeric</td>
+               <td>projectedCRS</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Projected CRS</td>
+               <td></td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="verticalDatumReference"></a><h2>Codelist Name: verticalDatumReference</h2><b>Identifier:</b>S100_HDF_verticalDatumReference (urn:mrn:iho:pub:S100:5:0)<br><b>Definition: </b><br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:0<br><b>Description: </b>
+      S-100 Part 10c enumeration verticalDatumReference
+      <br><b>Number of items: </b>2
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>1</td>
+               <td>numeric</td>
+               <td>s100VerticalDatum</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The vertical datum is one of those listed in S100_VerticalAndSoundingDatum</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>2</td>
+               <td>numeric</td>
+               <td>EPSG</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The vertical datum is one of those listed in the EPSG Registry</td>
+               <td></td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="S100_VerticalAndSoundingDatum"></a><h2>Codelist Name: S100_VerticalAndSoundingDatum</h2><b>Identifier:</b>S100_VerticalAndSoundingDatum (urn:mrn:iho:pub:S100:5:2)<br><b>Definition: </b>Allowable vertical and sounding datums<br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:2<br><b>Description: </b>
+      Standard codes in the S-100 codelist S100_VerticalAndSoundingDatum
+      <br><b>Number of items: </b>33
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>1</td>
+               <td>numeric</td>
+               <td>meanLowWaterSprings</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of the low waters of spring tides. This level is used as a tidal
+                  datum in some areas. Also called spring low water.</td>
+               <td>Mean Low Water Springs</td>
+            </tr>
+            <tr>
+               <td>2</td>
+               <td>numeric</td>
+               <td>meanLowerLowWaterSprings </td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of lower low water springs at a place.</td>
+               <td>Mean Lower Low Water Springs</td>
+            </tr>
+            <tr>
+               <td>3</td>
+               <td>numeric</td>
+               <td>meanSeaLevel</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of the surface of the sea at a tide station for all stages of the
+                  tide over a 19-year period, usually determined from hourly height readings measured
+                  from a fixed predetermined reference level.</td>
+               <td>Mean Sea Level</td>
+            </tr>
+            <tr>
+               <td>4</td>
+               <td>numeric</td>
+               <td>lowestLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level conforming to the lowest tide observed at a place, or some what
+                  lower.</td>
+               <td>Lowest Low Water</td>
+            </tr>
+            <tr>
+               <td>5</td>
+               <td>numeric</td>
+               <td>meanLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of all low waters at a place over a 19-year period.</td>
+               <td>Mean Low Water</td>
+            </tr>
+            <tr>
+               <td>6</td>
+               <td>numeric</td>
+               <td>lowestLowWaterSprings</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level conforming to the lowest water level observed at a place at spring
+                  tides during a period of time shorter than 19 years.</td>
+               <td>Lowest Low Water Springs</td>
+            </tr>
+            <tr>
+               <td>7</td>
+               <td>numeric</td>
+               <td>approximateMeanLowWaterSprings</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level, usually within 0.3m from that of Mean Low Water Springs (MLWS).</td>
+               <td>Approximate Mean Low Water Springs</td>
+            </tr>
+            <tr>
+               <td>8</td>
+               <td>numeric</td>
+               <td>indianSpringLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary tidal datum approximating the level of the mean of the lower low water
+                  at spring tides. It was first used in waters surrounding India.</td>
+               <td>Indian Spring Low Water</td>
+            </tr>
+            <tr>
+               <td>9</td>
+               <td>numeric</td>
+               <td>lowWaterSprings</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level, approximating that of mean low water springs (MLWS).</td>
+               <td>Low Water Springs</td>
+            </tr>
+            <tr>
+               <td>10</td>
+               <td>numeric</td>
+               <td>approximateLowestAstronomicalTide</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level, usually within 0.3m from that of Lowest Astronomical Tide (LAT).</td>
+               <td>Approximate Lowest Astronomical Tide</td>
+            </tr>
+            <tr>
+               <td>11</td>
+               <td>numeric</td>
+               <td>nearlyLowestLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level approximating the lowest water level observed at a place, usually
+                  equivalent to the Indian Spring Low Water (ISLW).</td>
+               <td>Nearly Lowest Low Water</td>
+            </tr>
+            <tr>
+               <td>12</td>
+               <td>numeric</td>
+               <td>meanLowerLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of the lower low waters at a place over a 19-year period.</td>
+               <td>Mean Lower Low Water</td>
+            </tr>
+            <tr>
+               <td>13</td>
+               <td>numeric</td>
+               <td>lowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The lowest level reached at a place by the water surface in one oscillation. Also
+                  called low tide.</td>
+               <td>Low Water. Used mostly in harbour and river engineering. Used in inland (non-tidal)
+                  waters. It is generally defined as a level which the daily mean water level would
+                  fall below less than 5% of the time and by no more than 0.2 metres during the navigation
+                  season. A single level surface is usually chosen as the low water datum for a whole
+                  lake. On a river, low water datum is a sloping surface which approximates the river
+                  surface at a low state.</td>
+            </tr>
+            <tr>
+               <td>14</td>
+               <td>numeric</td>
+               <td>approximateMeanLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level, usually within 0.3m from that of Mean Low Water (MLW).</td>
+               <td>Approximate Mean Low Water</td>
+            </tr>
+            <tr>
+               <td>15</td>
+               <td>numeric</td>
+               <td>approximateMeanLowerLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level, usually within 0.3m from that of Mean Lower Low Water (MLLW).</td>
+               <td>Approximate Mean Lower Low Water</td>
+            </tr>
+            <tr>
+               <td>16</td>
+               <td>numeric</td>
+               <td>meanHighWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of all high waters at a place over a 19-year period.</td>
+               <td>Mean High Water</td>
+            </tr>
+            <tr>
+               <td>17</td>
+               <td>numeric</td>
+               <td>meanHighWaterSprings</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of the high waters of spring tides. Also called spring high water.</td>
+               <td>Mean High Water Springs</td>
+            </tr>
+            <tr>
+               <td>18</td>
+               <td>numeric</td>
+               <td>highWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The highest level reached at a place by the water surface in one oscillation.</td>
+               <td>High Water. When used on inland non-tidal waters it is generally defined as a level
+                  which the daily mean water level exceeds less than 5% of the time.</td>
+            </tr>
+            <tr>
+               <td>19</td>
+               <td>numeric</td>
+               <td>approximateMeanSeaLevel</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level, usually within 0.3m from that of Mean Sea Level (MSL).</td>
+               <td>Approximate Mean Sea Level</td>
+            </tr>
+            <tr>
+               <td>20</td>
+               <td>numeric</td>
+               <td>highWaterSprings</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level, approximating that of mean high water springs (MHWS).</td>
+               <td>High Water Springs</td>
+            </tr>
+            <tr>
+               <td>21</td>
+               <td>numeric</td>
+               <td>meanHigherHighWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average height of higher high waters at a place over a 19-year period.</td>
+               <td>Mean Higher High Water</td>
+            </tr>
+            <tr>
+               <td>22</td>
+               <td>numeric</td>
+               <td>equinoctialSpringLowWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The level of low water springs near the time of an equinox.</td>
+               <td>Equinoctial Spring Low Water</td>
+            </tr>
+            <tr>
+               <td>23</td>
+               <td>numeric</td>
+               <td>lowestAstronomicalTide</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The lowest tide level which can be predicted to occur under average meteorological
+                  conditions and under any combination of astronomical conditions.</td>
+               <td>Lowest Astronomical Tide</td>
+            </tr>
+            <tr>
+               <td>24</td>
+               <td>numeric</td>
+               <td>localDatum</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary datum defined by a local harbour authority, from which levels and tidal
+                  heights are measured by this authority.</td>
+               <td>Local Datum</td>
+            </tr>
+            <tr>
+               <td>25</td>
+               <td>numeric</td>
+               <td>internationalGreatLakesDatum1985</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>A vertical reference system with its zero based on the mean water level at Rimouski/Pointe-au-Pere,
+                  Quebec, over the period 1970 to 1988.</td>
+               <td>International Great Lakes Datum 1985 [1207]</td>
+            </tr>
+            <tr>
+               <td>26</td>
+               <td>numeric</td>
+               <td>meanWaterLevel</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average of all hourly water levels over the available period of record.</td>
+               <td>Mean Water Level</td>
+            </tr>
+            <tr>
+               <td>27</td>
+               <td>numeric</td>
+               <td>lowerLowWaterLargeTide</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average of the lowest low waters, one from each of 19 years of observations.</td>
+               <td>Lower Low Water Large Tide</td>
+            </tr>
+            <tr>
+               <td>28</td>
+               <td>numeric</td>
+               <td>higherHighWaterLargeTide</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The average of the highest high waters, one from each of 19 years of observations.</td>
+               <td>Higher High Water Large Tide</td>
+            </tr>
+            <tr>
+               <td>29</td>
+               <td>numeric</td>
+               <td>nearlyHighestHighWater</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>An arbitrary level approximating the highest water level observed at a place, usually
+                  equivalent to the high water springs.</td>
+               <td>Nearly Highest High Water</td>
+            </tr>
+            <tr>
+               <td>30</td>
+               <td>numeric</td>
+               <td>highestAstronomicalTide </td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The highest tidal level which can be predicted to occur under average meteorological
+                  conditions and under any combination of astronomical conditions.</td>
+               <td>Highest Astronomical Tide</td>
+            </tr>
+            <tr>
+               <td>44</td>
+               <td>numeric</td>
+               <td>balticSeaChartDatum2000</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The datum refers to each Baltic country's realization of the European Vertical Reference
+                  System (EVRS) with land-uplift epoch 2000, which is connected to the Normaal Amsterdams
+                  Peil (NAP)</td>
+               <td>Baltic Sea Chart Datum 2000</td>
+            </tr>
+            <tr>
+               <td>46</td>
+               <td>numeric</td>
+               <td>internationalGreatLakesDatum2020</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>The 2020 update to the International Great Lakes Datum, the official reference system
+                  used to measure water level heights in the Great Lakes, connecting channels, and the
+                  St. Lawrence River system.</td>
+               <td>International Great Lakes Datum 2020. Unlike the previous two IGLDs, this datum update
+                  will use a geoid-based vertical datum that will be accessible using global navigation
+                  satellite systems (GNSS) such as the Global Positioning System (GPS).</td>
+            </tr>
+            <tr>
+               <td>50</td>
+               <td>numeric</td>
+               <td>nationalLowWaterDatum</td>
+               <td>urn:mrn:iho:pub:S100:5:2</td>
+               <td>A low water datum defined by a National authority, from which levels, clearances and
+                  tidal heights are measured by this authority.</td>
+               <td>National Low Water Datum</td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="S100_HDF_DataCodingFormat"></a><h2>Codelist Name: 
+         S100_HDF_DataCodingFormat
+         </h2><b>Identifier:</b>
+      S100_HDF_DataCodingFormat
+       (urn:mrn:iho:pub:S100:5:0)<br><b>Definition: </b>
+      Data coding formats for S-100 HDF5 data
+      <br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:0<br><b>Description: </b>
+      This copy of the codelist is limited to the codes used in S-104. Values not used in
+      S-104 are enclosed within comments.
+      <br><b>Number of items: </b>1
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>
+                  2
+                  </td>
+               <td>numeric</td>
+               <td>
+                  regularGrid
+                  </td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>
+                  Data at grid points forming a regular grid with constant cell spacing
+                  </td>
+               <td>Regular grids are commonly composed of perpendicularly crossing lines of equal spacing
+                  on each dimension, creating square or rectangular cells</td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="projectionMethod"></a><h2>Codelist Name: EPSG Coordinate Operation Method</h2><b>Identifier:</b>EPSG_projectionMethod (urn:mrn:iho:pub:S100:5:0)<br><b>Definition: </b>S-100 Part 10c table Projection Method + EPSG::9811<br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:0<br><b>Description: </b>Unlike other codelists, this codelist provides the EPSG codes for "Coordinate Operation
+      Methods" aka "projection method" in S-100, so the codespace for entries is the EPSG
+      dataset, and the entry identifiers are the EPSG numeric codes and NOT S-100 enumeration
+      codes (the relevant attribute in Part 10c is of datatype "integer", not "enumeration").<br><b>Number of items: </b>13
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>9805</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Mercator</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Mercator (variant B)</td>
+               <td>EPSG::9805</td>
+            </tr>
+            <tr>
+               <td>9807</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Transverse Mercator</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Transverse Mercator</td>
+               <td>EPSG::9807</td>
+            </tr>
+            <tr>
+               <td>9815</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Oblique Mercator</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Hotine Oblique Mercator (variant B)</td>
+               <td>EPSG::9815</td>
+            </tr>
+            <tr>
+               <td>9812</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Hotine Oblique Mercator</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Hotine Oblique Mercator (variant A)</td>
+               <td>EPSG::9812</td>
+            </tr>
+            <tr>
+               <td>9801</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Lambert Conic Conformal (1SP)</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Lambert Conic Conformal (1SP)</td>
+               <td>EPSG::9801</td>
+            </tr>
+            <tr>
+               <td>9802</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Lambert Conic Conformal (2SP)</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Lambert Conic Conformal (2SP)</td>
+               <td>EPSG::9802</td>
+            </tr>
+            <tr>
+               <td>9809</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Oblique Stereographic</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Oblique Stereographic</td>
+               <td>EPSG::9809</td>
+            </tr>
+            <tr>
+               <td>9810</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Polar Stereographic</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Polar Stereographic (variant A)</td>
+               <td>EPSG::9810</td>
+            </tr>
+            <tr>
+               <td>9819</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Krovak Oblique Conic Conformal</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Krovak</td>
+               <td>EPSG::9819</td>
+            </tr>
+            <tr>
+               <td>9818</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>American Polyconic</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>American Polyconic</td>
+               <td>EPSG::9818</td>
+            </tr>
+            <tr>
+               <td>9822</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Albers Equal Area</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Albers Equal Area</td>
+               <td>EPSG::9822</td>
+            </tr>
+            <tr>
+               <td>9820</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>Lambert Azimuthal Equal Area</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Lambert Azimuthal Equal Area</td>
+               <td>EPSG::9820</td>
+            </tr>
+            <tr>
+               <td>9811</td>
+               <td>urn:x-ogp:spec:schema-xsd:EPSG:2.2:dataset</td>
+               <td>New Zealand Map Grid</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>New Zealand Map Grid</td>
+               <td>EPSG::9811</td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="CV_CommonPointRule"></a><h2>Codelist Name: CV_CommonPointRule</h2><b>Identifier:</b>CV_CommonPointRule (urn:mrn:iho:pub:S100:5:0)<br><b>Definition: </b>Codes that identify methods for evaluating the coverage at positions that fall on
+      the boundary or in an area of overlap between geometric objects in the domain of the
+      coverage<br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:0<br><b>Description: </b>The S-100 codelist is a subset of the ISO 19123 CV_CommonPointRule codelist.<br><b>Number of items: </b>4
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>1</td>
+               <td>numeric</td>
+               <td>average</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>return the mean of the attribute values</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>2</td>
+               <td>numeric</td>
+               <td>low</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>use the least of the attribute values</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>3</td>
+               <td>numeric</td>
+               <td>high</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>use the greatest of the attribute values</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>4</td>
+               <td>numeric</td>
+               <td>all</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>return all the attribute values that can be determined for the position</td>
+               <td></td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="CV_SequenceType"></a><h2>Codelist Name: CV_SequenceType</h2><b>Identifier:</b>CV_SequenceType (urn:mrn:iho:pub:S100:5:0)<br><b>Definition: </b>Codes that identify the method of ordering grid points or value records<br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:0<br><b>Description: </b>The S-100 codelist is a subset of the ISO 19123 CV_SequenceType codelist.<br><b>Number of items: </b>6
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>1</td>
+               <td>numeric</td>
+               <td>linear</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Sequencing is consecutive along grid lines, starting with the first grid axis listed
+                  in scanDirection</td>
+               <td>For example, for 2-D grids with scan direction=(x,y), scanning will be in rowmajor
+                  order</td>
+            </tr>
+            <tr>
+               <td>2</td>
+               <td>numeric</td>
+               <td>boustrophedonic</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Variant of linear sequencing in which the direction of the scan is reversed on alternating
+                  grid lines. For grids of dimension &gt; 2, it is also reversed on alternating planes</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>3</td>
+               <td>numeric</td>
+               <td>CantorDiagonal</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Sequencing in alternating directions along parallel diagonals of the grid. For dimension
+                  &gt; 2, it is repeated in successive planes</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>4</td>
+               <td>numeric</td>
+               <td>spiral</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Sequencing in spiral order</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>5</td>
+               <td>numeric</td>
+               <td>Morton</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Sequencing along a Morton curve</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>6</td>
+               <td>numeric</td>
+               <td>Hilbert</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Sequencing along a Hilbert curve</td>
+               <td></td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="S100_CV_InterpolationMethod"></a><h2>Codelist Name: S100_CV_InterpolationMethod</h2><b>Identifier:</b>S100_CV_InterpolationMethod (urn:mrn:iho:pub:S100:5:0)<br><b>Definition: </b>Codes for interpolation methods between known feature attribute values associated
+      with geometric objects in the domain of the discrete coverage<br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:0<br><b>Description: </b>The S-100 codelist is both extension and restriction of the ISO 19123 CV_InterpolationMethod
+      codelist.<br><b>Number of items: </b>7
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>1</td>
+               <td>numeric</td>
+               <td>nearestneighbor</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Assign the feature attribute value associated with the nearest domain object in the
+                  domain of the coverage</td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>5</td>
+               <td>numeric</td>
+               <td>bilinear</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Assign a value computed by using a bilinear function of position within the grid cell</td>
+               <td>Only quadrilateral grids</td>
+            </tr>
+            <tr>
+               <td>6</td>
+               <td>numeric</td>
+               <td>biquadratic</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Assign a value computed by using a biquadratic function of position within the grid
+                  cell</td>
+               <td>Only quadrilateral grids</td>
+            </tr>
+            <tr>
+               <td>7</td>
+               <td>numeric</td>
+               <td>bicubic</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Assign a value computed by using a bicubic function of position within the grid cell</td>
+               <td>Only quadrilateral grids</td>
+            </tr>
+            <tr>
+               <td>8</td>
+               <td>numeric</td>
+               <td>lostarea</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Assign a value computed by using the lost area method described in ISO 19123</td>
+               <td>Only Thiessen polygons</td>
+            </tr>
+            <tr>
+               <td>9</td>
+               <td>numeric</td>
+               <td>barycentric</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>Assign a value computed by using the barycentric method described in ISO 19123</td>
+               <td>Only TIN</td>
+            </tr>
+            <tr>
+               <td>10</td>
+               <td>numeric</td>
+               <td>discrete</td>
+               <td>urn:mrn:iho:pub:S100:5:0</td>
+               <td>No interpolation method applies to the coverage</td>
+               <td></td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><a href="S100_HDF_DataOffsetCode"></a><h2>Codelist Name: 
+         S100_HDF_DataOffsetCode
+         </h2><b>Identifier:</b>
+      S100_HDF_DataOffsetCode
+       (urn:mrn:iho:pub:S100:5:2)<br><b>Definition: </b>
+      Enumeration for describing the location of the data point
+      <br><b>CodeSpace: </b>urn:mrn:iho:pub:S100:5:2<br><b>Description: </b>
+      Defined in S-104 and S-111
+      <br><b>Number of items: </b>5
+      <table>
+         <thead>
+            <tr>
+               <th>Entry ID</th>
+               <th>Entry ID CSpace</th>
+               <th>Name</th>
+               <th>Name CSpace</th>
+               <th>Definition</th>
+               <th>Description</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>
+                  1
+                  </td>
+               <td>numeric</td>
+               <td>
+                  LowerLeft
+                  </td>
+               <td>urn:mrn:iho:pub:S100:5:2</td>
+               <td>
+                  Grid coordinates XMin, YMin (“Lower left”) corner of cell
+                  </td>
+               <td>See Table Data Offset Code in S-104 and S-111 Edtions 2.0.1 and 2.1.0</td>
+            </tr>
+            <tr>
+               <td>
+                  2
+                  </td>
+               <td>numeric</td>
+               <td>
+                  UpperRight
+                  </td>
+               <td>urn:mrn:iho:pub:S100:5:2</td>
+               <td>
+                  Grid coordinates XMax, YMax (“Upper right”) corner of cell
+                  </td>
+               <td>See Table Data Offset Code in S-104 and S-111 Edtions 2.0.1 and 2.1.0</td>
+            </tr>
+            <tr>
+               <td>
+                  3
+                  </td>
+               <td>numeric</td>
+               <td>
+                  LowerRight
+                  </td>
+               <td>urn:mrn:iho:pub:S100:5:2</td>
+               <td>
+                  Grid coordinates XMax, YMin (“Lower right”) corner of cell
+                  </td>
+               <td>See Table Data Offset Code in S-104 and S-111 Edtions 2.0.1 and 2.1.0</td>
+            </tr>
+            <tr>
+               <td>
+                  4
+                  </td>
+               <td>numeric</td>
+               <td>
+                  UpperLeft
+                  </td>
+               <td>urn:mrn:iho:pub:S100:5:2</td>
+               <td>
+                  Grid coordinates XMin, YMax (“Upper left”) corner of cell
+                  </td>
+               <td>See Table Data Offset Code in S-104 and S-111 Edtions 2.0.1 and 2.1.0</td>
+            </tr>
+            <tr>
+               <td>
+                  5
+                  </td>
+               <td>numeric</td>
+               <td>
+                  Barycenter
+                  </td>
+               <td>urn:mrn:iho:pub:S100:5:2</td>
+               <td>
+                  Centroid of cell
+                  </td>
+               <td>See Table Data Offset Code in S-104 and S-111 Edtions 2.0.1 and 2.1.0</td>
+            </tr>
+         </tbody>
+      </table><a href="#top">top</a><hr><i>Stylesheet: CT_CodelistHTMLv2.xsl Version: 2023-01-31</i></body>
+</html>
