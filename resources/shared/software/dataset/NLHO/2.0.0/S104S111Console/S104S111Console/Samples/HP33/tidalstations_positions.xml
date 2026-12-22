@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TidalStations xmlns:gml="http://www.opengis.net/gml">
+	<TidalStation>
+		<Name>Amaliahaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.9949	51.9622</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Baalhoek</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.1026	51.3661</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Bath</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.2100	51.3992</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Bergse Diepsluis west</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.1658 51.5113</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Breskens-Veerhaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.5646 51.3991</gml:pos>			
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Brouwershavensche Gat 02</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.6171	51.7676</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Brouwershavensche Gat punt 02</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.6171	51.7676</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Brouwershavensche Gat 08</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.8115	51.7508</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Cadzand</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.3763	51.3793</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Delfzijl</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>6.9331	53.3264</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Den Helder</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.7450	52.9644</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Den-Oever-buiten</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.0456	52.9315</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Dordrecht</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.6702	51.8196</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Eemhaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.4176	51.8892</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Eemshaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>6.8284	53.4487</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Euro platform</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.2751	51.9978</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Europahaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.0292	51.9622</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Gat van Borssele</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.7688	51.4072</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Geulhaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.3138	51.8886</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Goidschalxoord</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.4516	51.8303</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Hansweert</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.0070	51.4456</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Haringvliet 10</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.8608	51.8631</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Harlingen</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.4094	53.1756</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Harmsenbrug</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.2109	51.9018</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Hartelbrug</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.3078	51.8664</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Hartelhaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.0425	51.9297</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Hoek van Holland</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.1199	51.9776</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Holwerd</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.8766	53.4019</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Huibertgat</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>6.3984	53.5738</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>IJmuiden-buitenhaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.5548	52.4623</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>K13a-platform</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.2189	53.2170</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Kats-buiten</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.8654	51.5440</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Kornwerderzand-buiten</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.3366	53.0699</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Krammersluizen-west</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.1443	51.6594</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Krimpen-ad-Lek</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.6289	51.8907</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Lauwersoog</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>6.1970	53.4087</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Lichteiland Goeree</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.6684	51.9250</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Maassluis</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.2498	51.9175</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Marollegat</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.1920	51.4798</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Nes</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.7605	53.4300</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Nieuwe Statenzijl</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>7.2074	53.2316</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Oosterschelde 11</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.4811	51.6429</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Oosterschelde 14</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.6759	51.7216</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Oudeschild</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.8502	53.0388</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Overloop van Hansweert</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.9649	51.4054</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Parksluis</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.4645	51.9065</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Roompot binnen</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.6864	51.6191</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Roompot buiten</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.6821	51.6196</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Rotterdam</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.4998	51.9200</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Rozenburgsesluis zuidzijde</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.2298	51.8912</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Rozenburgsesluis noordzijde</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.2289	51.8958</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Schaar van de Noord</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.1650	51.3779</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Scheveningen</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.2636	52.0990</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Schiermonnikoog</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>6.2029	53.4689</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Schoonhoven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.8513	51.9431</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Spijkenisse</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.3340	51.8617</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Stavenisse</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.0060	51.5954</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Suurhoffbrug-noordzijde</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.1072	51.9377</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Tennesseehaven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.0936	51.9635</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Terneuzen</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.8198	51.3362</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Terschelling Noordzee</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.3330	53.4425</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Texel Noordzee</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.7332	53.1206</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Vlaardingen</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.3491	51.8996</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Vlakte van de Raan</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.2422	51.5037</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Vlieland haven</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.0915	53.2961</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Vlissingen</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.5961	51.4423</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Walsoorden</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.0262	51.3984</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Westkapelle</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>3.4400	51.5215</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>West-Terschelling</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.2200	53.3631</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Wierumergronden</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>5.9583	53.5158</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Yerseke</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.0751	51.5062</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Moerdijk</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.6217	51.7050</gml:pos>
+		</gml:Point>
+	</TidalStation>
+	<TidalStation>
+		<Name>Rak noord</Name>
+		<gml:Point srsDimension="2" srsName="EPSG:4326">
+			<gml:pos>4.4217	51.6950</gml:pos>
+		</gml:Point>
+	</TidalStation>
+</TidalStations>
+	

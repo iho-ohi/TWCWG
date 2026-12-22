@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Variables>
+  <Variable name="xData" dimensions="1" dataType="double">Mesh1_nodes_x</Variable>
+  <Variable name="yData" dimensions="1" dataType="double">Mesh1_nodes_y</Variable>
+  <Variable name="timeData" dimensions="1" dataType="double">time</Variable>
+  <Variable name="velvData" dimensions="2" dataType="single">v</Variable>
+  <Variable name="veluData" dimensions="2" dataType="single">u</Variable>
+  <TypeOfData>CDF</TypeOfData>
+  <CoordinateSystem>ETRS89 / UTM zone 31N</CoordinateSystem>
+  <TimeStamps>Relative</TimeStamps>
+  <ReferenceTidalStation>Zeebrugge_2026_INT.xml</ReferenceTidalStation>
+  <StartTime>2026-01-01</StartTime>
+  <EndTime>2026-02-01</EndTime>
+  <FlowSpeedUnit>Knots</FlowSpeedUnit>
+</Variables>

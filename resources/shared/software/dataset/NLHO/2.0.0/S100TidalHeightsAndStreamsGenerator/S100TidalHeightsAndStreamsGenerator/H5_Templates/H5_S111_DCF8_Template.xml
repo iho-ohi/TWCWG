@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<S111Product attributes="yes">
+    <Attributes>
+        <Attribute name="productSpecification" type="string" fillValue="INT.IHO.S-111.1.2" maxOccurs="1" minOccurs="1"/>
+        <Attribute name="issueDate" type="datetime" mask="yyyyMMdd" maxOccurs="1" minOccurs="1"/>
+        <Attribute name="horizontalCRS" type="int" maxOccurs="1" minOccurs="1"/>
+        <Attribute name="westBoundLongitude" type="float" maxOccurs="1" minOccurs="1" maxInclusive="180.00" minInclusive="-180.00"/>
+        <Attribute name="eastBoundLongitude" type="float" maxOccurs="1" minOccurs="1" maxInclusive="180.00" minInclusive="-180.00"/>
+        <Attribute name="southBoundLatitude" type="float" maxOccurs="1" minOccurs="1" maxInclusive="90.00" minInclusive="-90.00"/>
+        <Attribute name="northBoundLatitude" type="float" maxOccurs="1" minOccurs="1" maxInclusive="90.00" minInclusive="-90.00"/>
+        <Attribute name="geographicIdentifier" type="string" maxOccurs="1" minOccurs="0"/>
+		<Attribute name="nameOfHorizontalCRS" type="string" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/horizontalCRS" value="-1" operator="equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="typeOfHorizontalCRS" type="HDF5Enum" codeList="https://staging.s100dev.net/schemas/S111/2.0.0/20240630/resources/Codelists/cat/codelists.xml#typeOfHorizontalCRS" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/horizontalCRS" value="-1" operator="equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="horizontalCS" type="int" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/horizontalCRS" value="-1" operator="equals"/>
+				<Condition field="" refersTo="/typeOfHorizontalCRS" value="1" operator="equals">
+					<AllowedValues>
+						<AllowedValue>6422</AllowedValue>
+					</AllowedValues>
+				</Condition>
+				<Condition field="" refersTo="/typeOfHorizontalCRS" value="2" operator="equals">
+					<AllowedValues>
+						<AllowedValue>4400</AllowedValue>
+						<AllowedValue>4500</AllowedValue>
+					</AllowedValues>
+				</Condition>
+			</Conditions>
+		</Attribute>
+		<Attribute name="horizontalDatum" type="int" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/horizontalCRS" value="-1" operator="equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="nameOfHorizontalDatum" type="string" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/horizontalDatum" value="-1" operator="equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="primeMeridian" type="int" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/horizontalDatum" value="-1" operator="equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="spheroid" type="int" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/horizontalDatum" value="-1" operator="equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="projectionMethod" type="int" maxOccurs="1" minOccurs="1">
+			<Conditions>
+				<Condition field="minOccurs" onFailValue="0" refersTo="/typeOfHorizontalCRS" value="2" operator="equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="projectionParameter1" type="double" maxOccurs="1" minOccurs="0">
+			<Conditions>
+				<Condition field="" refersTo="/projectionMethod" value="" operator="not-equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="projectionParameter2" type="double" maxOccurs="1" minOccurs="0">
+			<Conditions>
+				<Condition field="" refersTo="/projectionMethod" value="" operator="not-equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="projectionParameter3" type="double" maxOccurs="1" minOccurs="0">
+			<Conditions>
+				<Condition field="" refersTo="/projectionMethod" value="" operator="not-equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="projectionParameter4" type="double" maxOccurs="1" minOccurs="0">
+			<Conditions>
+				<Condition field="" refersTo="/projectionMethod" value="" operator="not-equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="projectionParameter5" type="double" maxOccurs="1" minOccurs="0">
+			<Conditions>
+				<Condition field="" refersTo="/projectionMethod" value="" operator="not-equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="falseNorthing" type="double" maxOccurs="1" minOccurs="0">
+			<Conditions>
+				<Condition field="" refersTo="/projectionMethod" value="" operator="not-equals"/>
+			</Conditions>
+		</Attribute>
+		<Attribute name="falseEasting" type="double" maxOccurs="1" minOccurs="0">
+			<Conditions>
+				<Condition field="" refersTo="/projectionMethod" value="" operator="not-equals"/>
+			</Conditions>
+		</Attribute>
+        <Attribute name="epoch" type="string" maxOccurs="1" minOccurs="0"/>
+        <Attribute name="datasetDeliveryInterval" type="string" maxOccurs="1" minOccurs="0"/>
+        <Attribute name="depthTypeIndex" type="HDF5Enum" codeList="https://staging.s100dev.net/schemas/S111/2.0.0/20240630/resources/Codelists/cat/codelists.xml#S111_DepthTypeIndex" maxOccurs="1" minOccurs="1"/>
+        <Attribute name="surfaceCurrentDepth" type="float" maxOccurs="1" minOccurs="1"/>
+        <Attribute name="issueTime" type="datetime" mask="HHmmssZ" maxOccurs="1" minOccurs="1"/>
+        <Attribute name="verticalCS" type="int" maxOccurs="1" minOccurs="1">
+            <Conditions>
+                <Condition field="minOccurs" onFailValue="0" refersTo="/depthTypeIndex" value="1" operator="equals"/>
+            </Conditions>
+            <AllowedValues>
+                <AllowedValue>6498</AllowedValue>
+                <AllowedValue>6499</AllowedValue>
+            </AllowedValues>
+        </Attribute>
+        <Attribute name="verticalCoordinateBase" type="HDF5Enum" fillValue="2" codeList="https://staging.s100dev.net/schemas/S111/2.0.0/20240630/resources/Codelists/cat/codelists.xml#verticalCoordinateBase" maxOccurs="1" minOccurs="1"/>
+        <Attribute name="verticalDatumReference" type="HDF5Enum" codeList="https://staging.s100dev.net/schemas/S111/2.0.0/20240630/resources/Codelists/cat/codelists.xml#verticalDatumReference" maxOccurs="1" minOccurs="1">
+            <Conditions>
+                <Condition field="minOccurs" onFailValue="0" refersTo="/depthTypeIndex" value="1" operator="equals"/>
+            </Conditions>
+            <AllowedValues>
+                <AllowedValue>1</AllowedValue>
+                <AllowedValue>2</AllowedValue>
+            </AllowedValues>
+        </Attribute>
+        <Attribute name="verticalDatum" type="int" maxOccurs="1" minOccurs="1">
+            <Conditions>
+                <Condition field="minOccurs" onFailValue="0" refersTo="/depthTypeIndex" value="1" operator="equals"/>
+            </Conditions>
+        </Attribute>
+    </Attributes>
+    <Group name="Group_F">
+        <DataSet name="SurfaceCurrent" attributes="yes" type="SurfaceCurrentInformationInstance">
+            <Columns>
+                <Column name="code" type="string"/>
+                <Column name="name" type="string"/>
+                <Column name="uom.name" type="string"/>
+                <Column name="fillValue" type="string"/>
+                <Column name="datatype" type="string"/>
+                <Column name="lower" type="string"/>
+                <Column name="upper" type="string"/>
+                <Column name="closure" type="string"/>
+            </Columns>
+            <Rows>
+                <Row>
+                    <Item name="code" type="string" value="surfaceCurrentSpeed"/>
+                    <Item name="name" type="string" value="Surface Current Speed"/>
+                    <Item name="uomName" type="string" value="knot"/>
+                    <Item name="fillValue" type="string" value="-9999.00"/>
+                    <Item name="datatype" type="string" value="H5T_FLOAT"/>
+                    <Item name="lower" type="string" value="0.0"/>
+                    <Item name="upper" type="string" value=""/>
+                    <Item name="closure" type="string" value="geSemiInterval"/>
+                </Row>
+                <Row>
+                    <Item name="code" type="string" value="surfaceCurrentDirection"/>
+                    <Item name="name" type="string" value="Surface Current Direction"/>
+                    <Item name="uomName" type="string" value="degree"/>
+                    <Item name="fillValue" type="string" value="-9999.0"/>
+                    <Item name="datatype" type="string" value="H5T_FLOAT"/>
+                    <Item name="lower" type="string" value="0.0"/>
+                    <Item name="upper" type="string" value="359.9"/>
+                    <Item name="closure" type="string" value="closedInterval"/>
+                </Row>
+            </Rows>
+        </DataSet>
+        <DataSet name="featureCode" value="SurfaceCurrent"/>
+    </Group>
+    <Group name="SurfaceCurrent" attributes="yes" feature="true">
+        <Attributes>
+            <Attribute name="dataCodingFormat" type="HDF5Enum" codeList="https://staging.s100dev.net/schemas/S111/2.0.0/20240630/resources/Codelists/cat/codelists.xml#S100_HDF_DataCodingFormat" maxOccurs="1" minOccurs="1"/>
+            <Attribute name="dimension" type="byte" fillValue="2" maxOccurs="1" minOccurs="1" maxInclusive="2" minInclusive="2"/>
+            <Attribute name="commonPointRule" type="HDF5Enum" codeList="https://staging.s100dev.net/schemas/S111/2.0.0/20240630/resources/Codelists/cat/codelists.xml#CV_CommonPointRule" maxOccurs="1" minOccurs="1"/>
+            <Attribute name="horizontalPositionUncertainty" type="float" maxOccurs="1" minOccurs="1" fillValue="-1.0" minExclusive="0.0"/>
+            <Attribute name="verticalUncertainty" type="float" maxOccurs="1" minOccurs="1" fillValue="-1.0" minExclusive="0.0"/>
+            <Attribute name="timeUncertainty" type="float" maxOccurs="1" minOccurs="0" fillValue="-1.0" minExclusive="0.0"/>
+            <Attribute name="numInstances" type="uint" maxOccurs="1" minOccurs="1" minInclusive="1"/>
+            <Attribute name="methodCurrentsProduct" type="string" maxOccurs="1" minOccurs="0"/>
+            <Attribute name="minDatasetCurrentSpeed" type="double" maxOccurs="1" minOccurs="1" fillValue="-1.0" minExclusive="0.0"/>
+            <Attribute name="maxDatasetCurrentSpeed" type="double" maxOccurs="1" minOccurs="1" fillValue="-1.0" minExclusive="0.0"/>
+        </Attributes>
+        <Group name="SurfaceCurrent"
+               multiple="true"
+               upper_limit="99"
+               attributes="yes"
+               feature_instance="true">
+            <Attributes>
+                <Attribute name="westBoundLongitude" type="float" maxOccurs="1" minOccurs="0" maxInclusive="180.00" minInclusive="-180.00"/>
+                <Attribute name="eastBoundLongitude" type="float" maxOccurs="1" minOccurs="0" maxInclusive="180.00" minInclusive="-180.00"/>
+                <Attribute name="southBoundLatitude" type="float" maxOccurs="1" minOccurs="0" maxInclusive="90.00" minInclusive="-90.00"/>
+                <Attribute name="northBoundLatitude" type="float" maxOccurs="1" minOccurs="0" maxInclusive="90.00" minInclusive="-90.00"/>
+                <Attribute name="numberOfTimes" type="uint" maxOccurs="1" minOccurs="0" minInclusive="1"/>
+                <Attribute name="timeRecordInterval" type="ushort" maxOccurs="1" minOccurs="0" minInclusive="1"/>
+                <Attribute name="dateTimeOfFirstRecord" type="DateTime" mask="yyyyMMddTHHmmssZ" maxOccurs="1" minOccurs="0" minInclusive="0001-01-01T00:00:00Z" maxInclusive="9999-12-31T23:59:59Z"/>
+                <Attribute name="dateTimeOfLastRecord" type="DateTime" mask="yyyyMMddTHHmmssZ" maxOccurs="1" minOccurs="0" minInclusive="0001-01-01T00:00:00Z" maxInclusive="9999-12-31T23:59:59Z"/>
+                <Attribute name="numGRP" type="uint" maxOccurs="1" minOccurs="1" minInclusive="1"/>
+                <Attribute name="dataDynamicity" type="HDF5Enum" codeList="https://staging.s100dev.net/schemas/S111/2.0.0/20240630/resources/Codelists/cat/codelists.xml#S104_DataDynamicity" maxOccurs="1" minOccurs="1"/>
+                <Attribute name="numberOfStations" type="uint" maxOccurs="1" minOccurs="1" minInclusive="1"/>
+            </Attributes>
+            <Group name="Group"
+                   multiple="true"
+                   upper_limit="999"
+                   attributes="yes"
+                   data="true">
+                <Attributes>
+                    <Attribute name="timeIntervalIndex" type="byte" maxOccurs="1" minOccurs="1" minInclusive="0" maxInclusive="1"/>
+                    <Attribute name="timeRecordInterval" type="ushort" maxOccurs="1" minOccurs="1" minInclusive="1">
+                        <Conditions>
+                            <Condition field="minOccurs" onFailValue="0" refersTo="/SurfaceCurrent/SurfaceCurrent/Group/timeIntervalIndex" value="1" operator="equals"/>
+                        </Conditions>
+                    </Attribute>
+                    <Attribute name="stationName" type="string" maxOccurs="1" minOccurs="0"/>
+                    <Attribute name="stationIdentification" type="string" maxOccurs="1" minOccurs="0"/>
+                    <Attribute name="numberOfTimes" type="uint" maxOccurs="1" minOccurs="1" minInclusive="1"/>
+                    <Attribute name="startDateTime" type="DateTime" mask="yyyyMMddTHHmmssZ" maxOccurs="1" minOccurs="1" minInclusive="0001-01-01T00:00:00Z" maxInclusive="9999-12-31T23:59:59Z"/>
+                    <Attribute name="endDateTime" type="DateTime" mask="yyyyMMddTHHmmssZ" maxOccurs="1" minOccurs="1" minInclusive="0001-01-01T00:00:00Z" maxInclusive="9999-12-31T23:59:59Z"/>
+                    <Attribute name="locationMRN" type="string" maxOccurs="1" minOccurs="0"/>
+                    <Attribute name="stationURL" type="string" maxOccurs="1" minOccurs="0"/>
+                </Attributes>
+                <DataSet name="values" type="SurfaceCurrentInstance" data="true">
+                    <Columns>
+                        <Column name="speed" type="float" data_field="Speed"/>
+                        <Column name="direction" type="float" data_field="Direction"/>
+                    </Columns>
+                </DataSet>
+            </Group>
+            <Group name="Positioning">
+                <DataSet name="geometryValues" type="GeometryValueInstance" data="true">
+                    <Columns>
+                        <Column name="longitude" type="double" data_field="Longitude"/>
+                        <Column name="latitude" type="double" data_field="Latitude"/>
+                    </Columns>
+                </DataSet>
+            </Group>
+            <DataSet name="uncertainty" type="Uncertainty">
+                <Columns>
+                    <Column name="name" type="string"/>
+                    <Column name="value" type="double"/>
+                </Columns>
+                <Rows>
+                    <Row>
+                        <Item name="name" value="surfaceCurrentSpeed"/>
+                        <Item name="value" type="double" value="-1.0"/>
+                    </Row>
+                    <Row>
+                        <Item name="name" value="surfaceCurrentDirection"/>
+                        <Item name="value" type="double" value="-1.0"/>
+                    </Row>
+                </Rows>
+            </DataSet>
+        </Group>
+        <DataSet name="axisNames" value="longitude,latitude" separator=","/>
+    </Group>
+</S111Product>

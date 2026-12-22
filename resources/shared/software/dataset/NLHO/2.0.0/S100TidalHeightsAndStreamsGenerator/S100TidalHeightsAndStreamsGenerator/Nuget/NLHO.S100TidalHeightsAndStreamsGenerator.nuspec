@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package >
+  <metadata>
+        <id>NLHO.S100TidalHeightsAndStreamsGenerator</id>
+        <version>1.2.240</version>
+        <title>S104/S111 Tidal Streams and Heights Generator</title>
+        <authors>Richard Flapper, Netherlands Hydrographic Service</authors>
+        <requireLicenseAcceptance>false</requireLicenseAcceptance>
+        <license type="expression">MIT</license>
+        <description>To be used as backend in generating S104 and S111 product files in use by the Netherlands Hydrographic Service</description>
+        <releaseNotes>Updates for S104/S111 v2.0</releaseNotes>
+        <copyright>(c) 2022,2023,2024,2025,2026 Netherlands Hydrographic Service</copyright>
+        <tags>S104, S111, Tidal Streams and Heights</tags>
+        <contentFiles>
+            <files include="H5_Templates/*.*" buildAction="Resource" copyToOutput="true"/>
+            <files include="NetCDF_Config/*.*" buildAction="Resource" copyToOutput="true"/>
+            <files include="Xml_Config/*.*" buildAction="Resource" copyToOutput="true"/>
+            <files include="Support/*.*" buildAction="Resource" copyToOutput="true"/>
+        </contentFiles>
+	      <dependencies>
+            <group targetFramework="net7.0">
+                <dependency id="PureHDF" version="2.1.2"/>
+                <dependency id="NetTopologySuite" version="2.6.0"/>
+                <dependency id="ProjNet" version="2.0.0"/>
+                <dependency id="SDSLite" version="3.0.1"/>
+                <dependency id="NLHO.S100TidalHeightsAndStreamsGenerator.Supplemental" version="1.0.30"/>
+		        </group>
+	    </dependencies>
+    </metadata>
+</package>

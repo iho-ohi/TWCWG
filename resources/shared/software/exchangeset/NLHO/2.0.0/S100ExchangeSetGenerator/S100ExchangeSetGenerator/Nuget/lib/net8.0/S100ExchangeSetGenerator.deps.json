@@ -1,0 +1,198 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "S100ExchangeSetGenerator/1.0.231": {
+        "dependencies": {
+          "EncDotNet.Iso8211": "0.7.0",
+          "EncDotNet.S100.Datasets.S101": "0.23.0",
+          "NetTopologySuite": "2.6.0",
+          "PureHDF": "2.1.2"
+        },
+        "runtime": {
+          "S100ExchangeSetGenerator.dll": {}
+        }
+      },
+      "EncDotNet.Iso8211/0.7.0": {
+        "runtime": {
+          "lib/net8.0/EncDotNet.Iso8211.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "EncDotNet.S100.Core/0.23.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/EncDotNet.S100.Core.dll": {
+            "assemblyVersion": "0.23.0.0",
+            "fileVersion": "0.23.0.0"
+          }
+        }
+      },
+      "EncDotNet.S100.Datasets.S101/0.23.0": {
+        "dependencies": {
+          "EncDotNet.Iso8211": "0.7.0",
+          "EncDotNet.S100.Core": "0.23.0",
+          "EncDotNet.S100.Features": "0.23.0",
+          "EncDotNet.S100.Portrayals": "0.23.0"
+        },
+        "runtime": {
+          "lib/net8.0/EncDotNet.S100.Datasets.S101.dll": {
+            "assemblyVersion": "0.23.0.0",
+            "fileVersion": "0.23.0.0"
+          }
+        }
+      },
+      "EncDotNet.S100.Features/0.23.0": {
+        "dependencies": {
+          "EncDotNet.S100.Core": "0.23.0"
+        },
+        "runtime": {
+          "lib/net8.0/EncDotNet.S100.Features.dll": {
+            "assemblyVersion": "0.23.0.0",
+            "fileVersion": "0.23.0.0"
+          }
+        }
+      },
+      "EncDotNet.S100.Portrayals/0.23.0": {
+        "dependencies": {
+          "EncDotNet.S100.Core": "0.23.0"
+        },
+        "runtime": {
+          "lib/net8.0/EncDotNet.S100.Portrayals.dll": {
+            "assemblyVersion": "0.23.0.0",
+            "fileVersion": "0.23.0.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.9": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.926.27113"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/10.0.9": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+          "System.Diagnostics.DiagnosticSource": "10.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.926.27113"
+          }
+        }
+      },
+      "NetTopologySuite/2.6.0": {
+        "runtime": {
+          "lib/netstandard2.1/NetTopologySuite.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "PureHDF/2.1.2": {
+        "runtime": {
+          "lib/net8.0/PureHDF.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.1.2.0"
+          }
+        }
+      },
+      "System.Diagnostics.DiagnosticSource/10.0.9": {
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.DiagnosticSource.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.926.27113"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "S100ExchangeSetGenerator/1.0.231": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EncDotNet.Iso8211/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BHG9K0kGzxixfjJ3G24pqLPSl984CH4qy5Kzat/+SvFlPrOgHU4oLqN44gVjGiiR3iZBqTxHvh4PvBhwEbIKNg==",
+      "path": "encdotnet.iso8211/0.7.0",
+      "hashPath": "encdotnet.iso8211.0.7.0.nupkg.sha512"
+    },
+    "EncDotNet.S100.Core/0.23.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AtO0UO2BfamApnfZl8tiw1lf8elmOLWm0h+deF3NHkuhnPioVxvUrvaFsZoipf3a6K+OTmaOWeSGF0TfswB5wQ==",
+      "path": "encdotnet.s100.core/0.23.0",
+      "hashPath": "encdotnet.s100.core.0.23.0.nupkg.sha512"
+    },
+    "EncDotNet.S100.Datasets.S101/0.23.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Sa8SPDRmMqCj212E2TVZrKgluKH0DzuAc90arV0yUp+OKDTvFu3EiytMDWC27RmCOz3MDNBHPctZC3MR6asJiQ==",
+      "path": "encdotnet.s100.datasets.s101/0.23.0",
+      "hashPath": "encdotnet.s100.datasets.s101.0.23.0.nupkg.sha512"
+    },
+    "EncDotNet.S100.Features/0.23.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oB13CHOaoIHO6mqJRf2kRs1iLeI/eLsD54zGy21X4vKVMcg7OkN5HAXueovZzaEaLGAW6HOP6f3Tr/xKO8vaaw==",
+      "path": "encdotnet.s100.features/0.23.0",
+      "hashPath": "encdotnet.s100.features.0.23.0.nupkg.sha512"
+    },
+    "EncDotNet.S100.Portrayals/0.23.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s/MRUw03VAylG3X1BKaNPzen+siibA6v5xdzxs0p5Un++VfiVgfnpuNJpvlwjRo/99KSnN/PgY50JdeWr+LOWg==",
+      "path": "encdotnet.s100.portrayals/0.23.0",
+      "hashPath": "encdotnet.s100.portrayals.0.23.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g41l/30G3K4B/d/L8kjux0+30e27c8D0FVQ/PFCpbekgfDpj9mnDhieP67EqXWvl1EWNeZh2rpR4F5B/jcDOHA==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.9",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/10.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9S/DFt4cohlMPpzIxjG6kk0L8MuN2vDm9pbMCulxtJzzk82oJHVLBd8vuQxaPskaYQwKqmFmbannf5eoChgjYg==",
+      "path": "microsoft.extensions.logging.abstractions/10.0.9",
+      "hashPath": "microsoft.extensions.logging.abstractions.10.0.9.nupkg.sha512"
+    },
+    "NetTopologySuite/2.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1B1OTacTd4QtFyBeuIOcThwSSLUdRZU3bSFIwM8vk36XiZlBMi3K36u74e4OqwwHRHUuJC1PhbDx4hyI266X1Q==",
+      "path": "nettopologysuite/2.6.0",
+      "hashPath": "nettopologysuite.2.6.0.nupkg.sha512"
+    },
+    "PureHDF/2.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VeJM2EhQPU/HfoZxic2HDjF+CJEskJVuvU7vB4y29F6eJ6gnuLjudlSpFhUX+FY+jB6THpgWPByej5ay0X4g+Q==",
+      "path": "purehdf/2.1.2",
+      "hashPath": "purehdf.2.1.2.nupkg.sha512"
+    },
+    "System.Diagnostics.DiagnosticSource/10.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VzIU41Sb23Em98hDQc71LPwKTC72xkiG7lpCZaIkf84jBJW+ViaKPa24qqR4FPmj1N4vDWilzs6Dq5Om8aFj+Q==",
+      "path": "system.diagnostics.diagnosticsource/10.0.9",
+      "hashPath": "system.diagnostics.diagnosticsource.10.0.9.nupkg.sha512"
+    }
+  }
+}

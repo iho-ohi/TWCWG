@@ -1,0 +1,330 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyVersion>1.0.32</AssemblyVersion>
+    <FileVersion>1.0.32</FileVersion>
+	<PackageId>NLHO.S100TidalHeightsAndStreamsGenerator.Supplemental</PackageId>
+	<Version>1.0.32</Version>
+	<Product>S100TidalHeightsAndStreamsGenerator.Supplemental</Product>
+	<Title>Supplemental files and folders for S100 Tidal Height and Streams Generator</Title>
+	<Authors>Richard Flapper, Netherlands Hydrographic Service</Authors>
+	<Description>Supplemental files and folders for S100 Tidal Height and Streams Generator</Description>
+	<Company>Netherlands Hydrographic Service</Company>
+	<Copyright>2025, Netherlands Hydrographic Service</Copyright>
+	<AssemblyName>S100TidalHeightAndStreamsSupplemental</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="H5_Templates\H5_S104_DCF1_Template.xml" />
+    <None Remove="H5_Templates\H5_S104_DCF2_Template.xml" />
+    <None Remove="H5_Templates\H5_S104_DCF3_Template.xml" />
+    <None Remove="H5_Templates\H5_S104_DCF8_Template.xml" />
+    <None Remove="H5_Templates\H5_S111_DCF1_Template.xml" />
+    <None Remove="H5_Templates\H5_S111_DCF2_Template.xml" />
+    <None Remove="H5_Templates\H5_S111_DCF3_Template.xml" />
+    <None Remove="H5_Templates\H5_S111_DCF4_Template.xml" />
+    <None Remove="H5_Templates\H5_S111_DCF8_Template.xml" />
+    <None Remove="NetCDF_Config\BCP_gridvelocitytable_sigmaLayer_Zeebrugge-0101-0102-CSV_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\Kustwacht_S104_DCF2.xml" />
+    <None Remove="NetCDF_Config\Kustwacht_S104_DCF3.xml" />
+    <None Remove="NetCDF_Config\Kustwacht_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\linear_linear.xml" />
+    <None Remove="NetCDF_Config\maps2d_fews_rmm_osr_202407240000_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\Matroos_S111_DCF3.xml" />
+    <None Remove="NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\Nioz_S111_DCF4.xml" />
+    <None Remove="NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml" />
+    <None Remove="NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\S111_maps2d_fews_rmm_osr_202407240000_spring_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\streamgrid_irregular_irregular.xml" />
+    <None Remove="NetCDF_Config\streamgrid_irregular_regular.xml" />
+    <None Remove="NetCDF_Config\streamgrid_regular_regular.xml" />
+    <None Remove="NetCDF_Config\StroomatlasZeebrugge2024_S111_DCF2.xml" />
+    <None Remove="NetCDF_Config\waterlevelgrid_irregular_irregular.xml" />
+    <None Remove="NetCDF_Config\waterlevelgrid_irregular_regular.xml" />
+    <None Remove="NetCDF_Config\waterlevelgrid_regular_regular.xml" />
+    <None Remove="Support\LAT2006cm.xyz" />
+    <None Remove="Support\S-101FC_2.0.0.20241016.xml" />
+    <None Remove="Support\S-102FC_2.0.0.20241205.xml" />
+    <None Remove="Support\S-104FC_2.0.0.20240512.xml" />
+    <None Remove="Support\S-111FC_2.0.0.20240711.xml" />
+    <None Remove="Support\S-122FC_1.0.0.20170831.xml" />
+    <None Remove="Support\S-123FC_1.0.0.20170831.xml" />
+    <None Remove="Support\S-131FC_1.0.0.20230315.xml" />
+    <None Remove="Xml_Config\sample_nlho_hpd_transformer.xslt" />
+    <None Remove="Xml_Config\sample_rotterdam_streams_transformer.xslt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="H5_Templates\H5_S104_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S104_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S104_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S104_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S111_DCF1_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S111_DCF2_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S111_DCF3_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S111_DCF4_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="H5_Templates\H5_S111_DCF8_Template.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\BCP_gridvelocitytable_sigmaLayer_Zeebrugge-0101-0102-CSV_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Kustwacht_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Kustwacht_S104_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Kustwacht_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\linear_linear.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\maps2d_fews_rmm_osr_202407240000_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Matroos_Dcsm7_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Matroos_Dcsm7_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Matroos_Zuno4_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Matroos_S111_DCF3.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Matroos_Zuno4_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Nioz_S111_DCF4.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S104_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\Rotterdam_RWS-NSC-Fijn_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\S111_maps2d_fews_rmm_osr_202407240000_spring_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\streamgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\streamgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\streamgrid_linear_direct_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\streamgrid_linear_vector_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\streamgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\StroomatlasZeebrugge2024_S111_DCF2.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\waterlevelgrid_irregular_irregular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\waterlevelgrid_irregular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="NetCDF_Config\waterlevelgrid_regular_regular.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\LAT2006cm.xyz">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-101FC_2.0.0.20241016.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-102FC_2.0.0.20241205.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-104FC_2.0.0.20240512.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-111FC_2.0.0.20240711.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-122FC_1.2.1.20240916.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-122FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-122FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-123FC_1.2.1.20250807.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-123FC_2.0.0.20260406.xml">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-123FC_1.0.0.20170831.xml">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-131FC_2.0.0.20260804.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Support\S-131FC_1.0.0.20230315.xml">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Xml_Config\sample_nlho_hpd_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Xml_Config\sample_rotterdam_streams_transformer.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="lib\net70\concrt140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\hdf.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\hdf5.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\hdf5_hl.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\hdf5_tools.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\jpeg.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\libcurl.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\mfhdf.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\msvcp140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\nc-config">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\nccopy.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\ncdump.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\ncgen.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\ncgen3.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\netcdf.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\vcruntime140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\xdr.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="lib\net70\zlib1.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  
+  <ItemGroup>
+	<Content Include="lib\net70\*.*">
+		<Pack>true</Pack>
+		<PackagePath>lib\$(TargetFrameWork)</PackagePath>
+	</Content>  
+  </ItemGroup>
+  
+  <ItemGroup>
+    <Content Update="lib\net70\concrt140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\hdf.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\hdf5.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\hdf5_hl.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\hdf5_tools.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\jpeg.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\libcurl.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\mfhdf.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\msvcp140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\nc-config">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\nccopy.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\ncdump.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\ncgen.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\ncgen3.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\netcdf.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\vcruntime140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\xdr.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Update="lib\net70\zlib1.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>
