@@ -4,6 +4,7 @@
     Updated by Raphael Malyankar (Portolan Sciences LLC)
   Version 2.0.1 Lua conversion (OSI) 2026
   Version 2.0.1 Build 20261208 Update (NIWC) for S-111 Edition 2.0.1
+  Version 2.0.1 Build 20261223 Update id of rule files main and SurfaceCurrent
 -->
 <pc:portrayalCatalog xmlns:pc="http://www.iho.int/S100PortrayalCatalog/5.2"
   xmlns:xsl="http://www.w3.org/2001/XMLSchema"
@@ -198,10 +199,10 @@
   </displayPlanes>
   <context/>
   <rules>
-  	<ruleFile id="1">
+  	<ruleFile id="main">
       <description>
          <name>main</name>
-		<description>main</description>
+		 <description>main</description>
          <language>eng</language>
       </description>
       <fileName>main.lua</fileName>
@@ -209,7 +210,7 @@
       <fileFormat>LUA</fileFormat>
       <ruleType>TopLevelTemplate</ruleType>
    </ruleFile>
-    <ruleFile id="2">
+   <ruleFile id="SurfaceCurrent">
     <description>
        <name>SurfaceCurrent</name>
         <description>Surface Current</description>
@@ -219,7 +220,7 @@
     <fileType>Rule</fileType>
     <fileFormat>LUA</fileFormat>
     <ruleType>SubTemplate</ruleType>
-  </ruleFile>
+   </ruleFile>
    <ruleFile id="S100Scripting">
       <description>
          <name>S100Scripting</name>
